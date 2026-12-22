@@ -15,5 +15,5 @@
   "int_implementation": "not present in this source snapshot",
   "hardware_test_performed_during_preparation": false,
   "binary_in_upload_package": false,
-  "changes_since_validated_build": "Documentation and wiring comments only; VCC corrected to T20; GND test point unknown."
+  "changes_since_validated_build": "Documentation and wiring comments only; user confirmed VCC=T20 and GND=T23. No new hardware test or build performed."
 }

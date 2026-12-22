@@ -50,7 +50,7 @@
     },
     {
       "path": "inc/config/board_config.h",
-      "sha256": "5031163aaf234b1236604924af0b5bea02ca804b217f2db7312f46c0d7ac5569"
+      "sha256": "4b44dfde1f505f969522aa0463e3c0c11059c8f19db2748c701db31a3556307f"
     },
     {
       "path": "inc/drivers/st7789.h",
@@ -108,5 +108,12 @@
       "path": "tests/test_touch_and_snake.c",
       "sha256": "820941a47fc9ec10929a2460a8c7330e4a6a7391b9f5a955c2c844c0eb3a5150"
     }
-  ]
+  ],
+  "pinout_confirmed": {
+    "GND": "T23",
+    "VCC_3V3": "T20",
+    "SDA": "T9",
+    "SCL": "T10",
+    "INT": "T11"
+  }
 }

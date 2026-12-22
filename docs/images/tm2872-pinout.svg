@@ -6,12 +6,12 @@
 <rect x="36" y="120" width="1048" height="54" rx="8" fill="#183d64"/>
 <g font-size="19" fill="white" font-weight="600"><text x="60" y="154">J_TP</text><text x="180" y="154">信号</text><text x="400" y="154">触摸板测试点</text><text x="720" y="154">ESP32-S3</text></g>
 <g font-size="21" fill="#172b40">
-<text x="76" y="214">1</text><text x="180" y="214">GND</text><text x="400" y="214" fill="#a44b00">待确认（不是 T20）</text><text x="720" y="214">GND</text>
+<text x="76" y="214">1</text><text x="180" y="214">GND</text><text x="400" y="214" fill="#a44b00">T23</text><text x="720" y="214">GND</text>
 <text x="76" y="274">2</text><text x="180" y="274" fill="#c62828">VCC / 3V3</text><text x="400" y="274" fill="#c62828" font-weight="700">T20</text><text x="720" y="274">3.3V</text>
 <text x="76" y="334">3</text><text x="180" y="334" fill="#16804c">SDA</text><text x="400" y="334">T9</text><text x="720" y="334">GPIO4</text>
 <text x="76" y="394">4</text><text x="180" y="394" fill="#1766ae">SCL</text><text x="400" y="394">T10</text><text x="720" y="394">GPIO5</text>
 <text x="76" y="454">5</text><text x="180" y="454" fill="#8b6900">INT_N / ATTN</text><text x="400" y="454" font-weight="700">T11</text><text x="720" y="454">GPIO6（预留输入）</text></g>
 <g stroke="#dce3ea"><path d="M44 232H1076 M44 292H1076 M44 352H1076 M44 412H1076 M44 472H1076"/></g>
-<text x="44" y="514" font-size="17" fill="#a44b00">电源点以用户最新更正为准；T23 的用途尚未确认。</text>
+<text x="44" y="514" font-size="17" fill="#a44b00">电源点以用户最新更正为准；GND=T23，VCC=T20（用户确认）。</text>
 <text x="44" y="545" font-size="17" fill="#506478">当前可见源码仍为轮询快照，不能据此图宣称 INT 固件已合入。</text>
 </g></svg>
