@@ -1,0 +1,19 @@
+{
+  "esp_idf_version": "5.5.4",
+  "target": "esp32s3",
+  "build_result": "passed",
+  "configuration_recreated_from": "sdkconfig.defaults",
+  "config_value_differences_from_source": 0,
+  "firmware_name": "sample_project.bin",
+  "firmware_bytes": 337104,
+  "firmware_sha256": "17fa5b89db26260ce6668208ad174cb016dd31c2dffc63f328ab26e57e489dc2",
+  "app_partition_bytes": 1048576,
+  "host_regression": "passed",
+  "firmware_source_snapshot_files": 22,
+  "firmware_behaviour_changed": false,
+  "capture_mode_in_this_snapshot": "polling",
+  "int_implementation": "not present in this source snapshot",
+  "hardware_test_performed_during_preparation": false,
+  "binary_in_upload_package": false,
+  "changes_since_validated_build": "Documentation and wiring comments only; VCC corrected to T20; GND test point unknown."
+}

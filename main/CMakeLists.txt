@@ -1,0 +1,19 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "../src/bsp/bsp_board.c"
+        "../src/bsp/bsp_tm2872.c"
+        "../src/bsp/bsp_st7789.c"
+        "../src/drivers/tm2872.c"
+        "../src/drivers/st7789.c"
+        "../src/app/app_state.c"
+        "../src/app/snake_game.c"
+        "../src/app/app_tasks.c"
+    INCLUDE_DIRS
+        "."
+        "../inc"
+    REQUIRES
+        driver
+        esp_lcd
+        esp_timer
+)
