@@ -35,8 +35,8 @@
 
 | 触摸板信号 | ESP32-S3 | 模块测试点 |
 | --- | --- | --- |
-| GND | GND | T23（用户确认） |
-| 3V3 | 3.3V | T20（用户更正） |
+| GND | GND | T23  |
+| 3V3 | 3.3V | T20 |
 | SDA | GPIO4 | T9 |
 | SCL | GPIO5 | T10 |
 | INT_N | GPIO6，预留输入 | T11，INT/ATTN |
